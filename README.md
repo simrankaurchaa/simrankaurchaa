@@ -1,4 +1,4 @@
-# Hi, I'm Simran Kaur
+# Hi, I'm SIMRAN KAUR
 
 ### Cybersecurity Undergraduate | Aspiring AI Researcher | Trustworthy AI & Cloud Forensics
 
