@@ -1,6 +1,6 @@
 # Hi, I'm Simran Kaur 👋
 
-### Cybersecurity Undergraduate | Aspiring AI & Machine Learning Researcher
+### Cybersecurity Undergraduate | Aspiring AI Researcher | Trustworthy AI & Cloud Forensics
 
 I am a final-year BSc (Hons) Cyber Security student at De Montfort University Dubai, with a keen interest in Artificial Intelligence, Machine Learning, Explainable AI, and Cloud Forensics.
 
